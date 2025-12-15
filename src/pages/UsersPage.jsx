@@ -47,7 +47,7 @@ export default function UsersPage() {
         }
       });
     }
-  }, [dispatch, status]);
+  }, [dispatch, status, user]);
 
   // removed: schedule snackbar via loadUsers promise to avoid sync setState in effect
 
